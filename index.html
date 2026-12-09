@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azragül Salgın | Kişisel Site</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="yan">
+  <div class="logo">Azragül<span>Bilgisayar Programcılığı</span></div>
+  <nav aria-label="Ana menü">
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#projeler">Projeler</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+  <div class="alt"><a href="https://github.com/kullanici-adin" target="_blank" rel="noopener">GitHub profilim</a></div>
+</aside>
+
+<main>
+  <section class="hero">
+    <h1>Merhaba, ben <mark>Azragül</mark>.<br>Web ve veritabanı üzerine çalışıyorum.</h1>
+    <p>Bilgisayar Programcılığı öğrencisiyim. Sade, anlaşılır arayüzler kuruyor ve bunların arkasındaki veriyi düzenlemeyi öğreniyorum.</p>
+    <a class="dugme" href="#projeler">Projelerime göz at</a>
+  </section>
+
+  <section id="hakkimda">
+    <h2>Hakkımda</h2>
+    <div class="hakkimda">
+      <p>Bursa Uludağ Üniversitesi Bilgisayar Programcılığı 1. sınıf öğrencisiyim. HTML, CSS, PHP ve ilişkisel veritabanları (SQL/MySQL) üzerinde kendimi geliştiriyorum. Ekip içinde GitHub ile çalışmayı ve okunaklı, düzenli sayfalar yapmayı önemsiyorum.</p>
+      <ul class="bilgi">
+        <li><b>Okul</b>Bursa Uludağ Üniversitesi</li>
+        <li><b>Bölüm</b>Bilgisayar Programcılığı, 1. sınıf</li>
+        <li><b>Araçlar</b>VS Code, XAMPP, GitHub</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projeler">
+    <h2>Projeler</h2>
+    <article class="proje">
+      <div>
+        <h3>Kozahan Antika Web Sitesi</h3>
+        <p>4 kişilik ekiple geliştirdiğimiz antika tanıtım ve vitrin sayfası. Bölüm paylaşımı ve sürüm takibi GitHub üzerinden yapıldı.</p>
+      </div>
+      <div class="etiket"><span>HTML</span><span>CSS Flexbox</span><span>GitHub</span></div>
+    </article>
+    <article class="proje">
+      <div>
+        <h3>Kişisel Portfolyo Sitesi</h3>
+        <p>Semantik HTML, Flexbox ve CSS Grid ile hazırladığım, şu an baktığın site.</p>
+      </div>
+      <div class="etiket"><span>HTML5</span><span>CSS3</span></div>
+    </article>
+    <article class="proje">
+      <div>
+        <h3>İlişkisel Veritabanı ve SQL</h3>
+        <p>Tablo ilişkileri, sorgu pratiği ve yerel sunucuda veri modelleme çalışmaları.</p>
+      </div>
+      <div class="etiket"><span>SQL</span><span>MySQL</span><span>XAMPP</span></div>
+    </article>
+  </section>
+
+  <section id="iletisim">
+    <h2>İletişim</h2>
+    <p style="margin-bottom:1.2rem">Doğrudan yazmak istersen: <a href="mailto:azragulsalgin@gmail.com">azragulsalgin@gmail.com</a></p>
+    <form action="mailto:azragulsalgin@gmail.com" method="post" enctype="text/plain">
+      <label>Adın
+        <input type="text" name="Ad" required>
+      </label>
+      <label>E-posta
+        <input type="email" name="E-posta" required>
+      </label>
+      <label>Mesajın
+        <textarea name="Mesaj" required></textarea>
+      </label>
+      <button class="dugme" type="submit" style="justify-self:start;margin-top:0">Mesajı gönder</button>
+    </form>
+  </section>
+
+  <footer>&copy; 2026 Azragül Salgın</footer>
+</main>
+
+</body>
+</html>
